@@ -1,0 +1,10 @@
+# VORTEX PHOTOS V5+ — requirements.txt
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+aiosqlite==0.20.0
+python-multipart==0.0.12
+opencv-contrib-python==4.10.0.84
+numpy==1.26.4
+easyocr==1.7.2
+Pillow==11.0.0
+pydantic==2.10.1
